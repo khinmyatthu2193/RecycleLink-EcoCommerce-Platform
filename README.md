@@ -28,8 +28,7 @@ encourage a circular economy in Myanmar.
 
 ### Project Supervisor
 
-**Daw Yin Myo Kay Khine Thaw**  
-Myanmar Institute of Information Technology
+**Daw Yin Myo Kay Khine Thaw**, Myanmar Institute of Information Technology
 
 ## Features
 
