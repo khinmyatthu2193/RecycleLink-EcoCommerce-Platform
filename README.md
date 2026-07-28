@@ -5,6 +5,32 @@ to buy, sell, and recycle reusable materials and eco-friendly products. The
 application is built with Django and provides product discovery, shopping,
 supplier location, and community features in English and Burmese.
 
+## Academic Project
+
+RecycleLink was developed as a **Special Project at the Myanmar Institute of
+Information Technology (MIIT)** during Semester I of the 2024–2025 academic
+year. It was submitted in partial fulfillment of the requirements for the
+**Bachelor of Engineering (Honours) degree in Computer Science and
+Engineering**.
+
+The project explores how an online marketplace can connect individuals,
+businesses, and recycling suppliers. Its goal is to make it easier to buy
+recycled products, sell recyclable waste, reduce landfill disposal, and
+encourage a circular economy in Myanmar.
+
+## Team Members
+
+| Name | Student ID |
+| --- | --- |
+| Hsu Myat Thandar | 2021-MIIT-CSE-012 |
+| Khin Myat Thu | 2021-MIIT-CSE-020 |
+| Lin Lae Phyu | 2021-MIIT-CSE-028 |
+
+### Project Supervisor
+
+**Daw Yin Myo Kay Khine Thaw**  
+Myanmar Institute of Information Technology
+
 ## Features
 
 - Buy and sell recycled or reusable products
@@ -115,6 +141,22 @@ RecycleLink-EcoCommerce-Platform/
   development rather than a multi-process production deployment.
 - Set `DEBUG`, `ALLOWED_HOSTS`, storage, and production secrets appropriately
   before deploying.
+
+## Acknowledgements
+
+The team gratefully acknowledges the Myanmar Institute of Information
+Technology and the Government of the Union of Myanmar for supporting this
+Special Project.
+
+Special thanks are extended to:
+
+- **Daw Yin Myo Kay Khine Thaw**, Project Supervisor, for her guidance,
+  advice, close supervision, and support throughout the project
+- **Dr. Win Aye**, Rector of MIIT
+- **Dr. Myat Thuzar Tun**, Pro-Rector and Instructor-in-Charge of MIIT
+- **Dr. Khaing Nyunt Myaing**, Pro-Rector of MIIT
+- The professors and faculty members of MIIT who provided feedback and advice
+  during the project's presentations and development
 
 ## License
 
