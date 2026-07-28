@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplier Dashboard</title>
+</head>
+<body>
+    <h1>Supplier Notifications</h1>
+    <ul id="notifications"></ul>
+
+    <script>
+        const socket = new WebSocket("ws://127.0.0.1:8000/ws/supplier_notifications/");
+
+        socket.onmessage = function(event) {
+            const data = JSON.parse(event.data);
+            const notifications = document.getElementById("notifications");
+            const newNotification = document.createElement("li");
+            newNotification.innerText = data.message;
+            notifications.appendChild(newNotification);
+        };
+    </script>
+</body>
+</html>
